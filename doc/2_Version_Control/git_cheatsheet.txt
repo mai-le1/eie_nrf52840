@@ -1,0 +1,9 @@
+
+git commit - Save staged changes
+git branch - List, create, delete, or rename branches
+git checkout - Switch branches (-b to create) or restore files
+git pull - Fetch + merge (or --rebase) from remote
+git push - Upload commits
+git merge - Merge a branch into current
+git rebase - Reapply commits onto new base
+git fetch - Download from remote without merging
