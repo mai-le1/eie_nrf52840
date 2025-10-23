@@ -35,7 +35,7 @@ int main(void){
         {
             gpio_pin_toggle_dt(&leds[i]);
         }
-        k_msleep(1000)
+        k_msleep(1000);
     }
     
 }
