@@ -11,14 +11,14 @@
 #define LED2_NODE DT_ALIAS(led2)
 #define LED3_NODE DT_ALIAS(led3)
 
-static const struct gpio_dt_spec led0 = 
+static const struct gpio_dt_spec leds[] = 
 {
-    GPIO_DT_SPEC_GET(LED0_NODE, gpios);
-    GPIO_DT_SPEC_GET(LED1_NODE, gpios);
-    GPIO_DT_SPEC_GET(LED2_NODE, gpios);
-    GPIO_DT_SPEC_GET(LED3_NODE, gpios);
+    GPIO_DT_SPEC_GET(LED0_NODE, gpios),
+    GPIO_DT_SPEC_GET(LED1_NODE, gpios),
+    GPIO_DT_SPEC_GET(LED2_NODE, gpios),
+    GPIO_DT_SPEC_GET(LED3_NODE, gpios),
 
-}
+};
 
 int main(void){
 
